@@ -1,0 +1,25 @@
+# Taxonomy
+
+Personal folder archive.
+
+- [Taxonomy/An Introduction to Mathematical Taxonomy_.pdf](Taxonomy/An%20Introduction%20to%20Mathematical%20Taxonomy_.pdf)
+- [Taxonomy/Barcoding Nature.pdf](Taxonomy/Barcoding%20Nature.pdf)
+- [Taxonomy/Basic Anthropod Taxonomy_.pdf](Taxonomy/Basic%20Anthropod%20Taxonomy_.pdf)
+- [Taxonomy/Clinical Plant Taxonomy_.pdf](Taxonomy/Clinical%20Plant%20Taxonomy_.pdf)
+- [Taxonomy/Freshwater Nematodes.pdf](Taxonomy/Freshwater%20Nematodes.pdf)
+- [Taxonomy/Illustrated Guide to Soil Taxonomy_.pdf](Taxonomy/Illustrated%20Guide%20to%20Soil%20Taxonomy_.pdf)
+- [Taxonomy/Keys to Soil Taxonomy_.pdf](Taxonomy/Keys%20to%20Soil%20Taxonomy_.pdf)
+- [Taxonomy/Molecular Plant Taxonomy_.pdf](Taxonomy/Molecular%20Plant%20Taxonomy_.pdf)
+- [Taxonomy/Plant Taxonomy and Biosystematics.pdf](Taxonomy/Plant%20Taxonomy%20and%20Biosystematics.pdf)
+- [Taxonomy/Principles of Animal Taxonomy_.pdf](Taxonomy/Principles%20of%20Animal%20Taxonomy_.pdf)
+- [Taxonomy/Principles of Plant Taxonomy_.pdf](Taxonomy/Principles%20of%20Plant%20Taxonomy_.pdf)
+- [Taxonomy/Programme Book_.pdf](Taxonomy/Programme%20Book_.pdf)
+- [Taxonomy/Talk and Taxonomy_.pdf](Taxonomy/Talk%20and%20Taxonomy_.pdf)
+- [Taxonomy/Taxonomy for Learning, Teaching and Assessing_.pdf](Taxonomy/Taxonomy%20for%20Learning%2C%20Teaching%20and%20Assessing_.pdf)
+- [Taxonomy/Taxonomy Matching using Background Knowledge_.pdf](Taxonomy/Taxonomy%20Matching%20using%20Background%20Knowledge_.pdf)
+- [Taxonomy/Taxonomy of Angiosperm and Biodiversity_.pdf](Taxonomy/Taxonomy%20of%20Angiosperm%20and%20Biodiversity_.pdf)
+- [Taxonomy/The Genus Aspergillus_.pdf](Taxonomy/The%20Genus%20Aspergillus_.pdf)
+- [Taxonomy/The New Taxonomy_.pdf](Taxonomy/The%20New%20Taxonomy_.pdf)
+- [Taxonomy/The Poverty of the Linnaean Hierarchy_.pdf](Taxonomy/The%20Poverty%20of%20the%20Linnaean%20Hierarchy_.pdf)
+- [Taxonomy/Trichoderma and Gliocladium.pdf](Taxonomy/Trichoderma%20and%20Gliocladium.pdf)
+- [Taxonomy/World Spice Plants.pdf](Taxonomy/World%20Spice%20Plants.pdf)
